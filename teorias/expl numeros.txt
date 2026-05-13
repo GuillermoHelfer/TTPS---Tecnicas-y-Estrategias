@@ -1,0 +1,4 @@
+si me pide que hay personas y tengo que repartirles objetos,
+me doy cuenta que quiero saber un numero combinatorio, en vez
+de calcular algo con factorial se puede hacer con prog dinam
+usando combinatoria binomial

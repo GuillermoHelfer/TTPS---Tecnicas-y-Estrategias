@@ -1,0 +1,7 @@
+en el mod() hay que hacer asi
+
+double mod() const {
+    return sqrtl ((double) x * x + (double) y * y);
+}
+
+si uno tabaja con double hay que crearse dos variables aux double y despues castearlas a long double porque la segunda opcion tarda mucho

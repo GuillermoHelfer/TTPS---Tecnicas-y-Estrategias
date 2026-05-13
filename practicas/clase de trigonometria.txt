@@ -1,0 +1,24 @@
+a partir de tres puntos podemos detectar si un punto esta a la derecha o izq de otro punto o si gira o no en sentido horario.
+
+Se hace con el producto cruzado que, si los segmentos parten el origen o si despues se desplazan.
+Dados 2 segmentos P.0 P.1 y P.1 P.2
+	chequear el segmento p1p2 como gira con respecto con p0p1.
+	
+
+Poligonos convexos y concavos:
+	Los regulares son los que tienen igual longitud de laados.
+
+	Son convexos cuando se puede trazar una linea dentro del poligono y 
+	cruza una linea
+
+EJEMPLO MUY COMUN:
+	Maxima cantidad de puntos en una recta.
+	Par de puntos mas cercanos
+	
+
+El examen es fines de noviembre y consta de una serie de ejercicios que deben
+ser resueltos en el aula en un tiempo de 3horas. Para la aprobacion de la cursada
+se debera cumplir con la aceptacion de juces mediante el pase de varios tests.
+Se puede traer un spreadsheet con algoritmos estilo Dijkstra.
+Hay que hacer ejercicios para estar preparados para resolver sin mucho retraso
+en la programacion y el seteo de las variables.

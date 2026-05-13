@@ -1,0 +1,3 @@
+DSU componentes disjuntos, es decir que no comparten elementos. (no hay elementos repetidos/iguales). (No se hace interseccion porque siempre es vacia).
+NO SE REPITEN ELEMENTOS, cada nodo es unico.
+

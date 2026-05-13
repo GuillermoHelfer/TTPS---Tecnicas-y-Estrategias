@@ -1,0 +1,16 @@
+Hacer programacion dinamica cuando:
+    - se pueda definir un estado
+    - se pueden conocer las dependencias de los estados entre si
+    - la cantidad de estados y relaciones debe ser adecuado a nuestro tiempo y memoria
+    - las relaciones tienden a llegar a los casos bases, es decir, no se generan "bucles"
+      entre las relaciones. En palabras mas tecnicas, los estados y las relaciones forman un 
+      grafo dirigido aciclico.
+
+Memoization: a medida que vamos procesando, vamos guardando el dato del nodo procesado.
+    f = [-1] * (n+1)
+    f[0],f[1] = 0, 1
+
+    si NO es -1 (init), entonces devuelve el dato procesado guardado en el vector f,
+    caso contrario, lo calcula.
+
+
